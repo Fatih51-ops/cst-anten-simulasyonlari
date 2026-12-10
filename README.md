@@ -1,6 +1,6 @@
 # CST Studio Suite ile Anten ve İletim Hattı Simülasyonları
 
-![Dipol uzak alan](docs/images/dipol_farfield.jpg)
+![Banner](docs/images/banner.jpg)
 
 CST Studio Suite (Learning Edition) ile dört RF yapının modellenmesi ve 3D elektromanyetik simülasyonu:
 
@@ -12,6 +12,14 @@ CST Studio Suite (Learning Edition) ile dört RF yapının modellenmesi ve 3D el
 | 4 | **Yarım dalga (λ/2) dipol anten** | 1.89 GHz, L = 83.35 mm, Ø 1.5 mm, Zᵢ = 73 Ω | S11, E/H alanı, uzak alan |
 
 Kocaeli Üniversitesi, Elektronik ve Haberleşme Mühendisliği — **Mühendislik Uygulamalarına Giriş** dersi (Bahar 2025, Prof. Dr. Alp Oral Salman).
+
+## Bir bakışta
+
+| Mikroşerit yama anten | λ/2 dipol uzak alan | WR-340 dalga kılavuzu E alanı |
+|---|---|---|
+| ![](docs/images/patch_model.jpg) | ![](docs/images/dipol_farfield.jpg) | ![](docs/images/waveguide_e_alani.jpg) |
+| **Patch S11 (2.4 GHz)** | **Dipol modeli** | **Koaks modeli (RG-9B/U)** |
+| ![](docs/images/patch_s11.jpg) | ![](docs/images/dipol_model.jpg) | ![](docs/images/koaks_model.jpg) |
 
 ## Hesaplar
 - **Dipol:** λ = c / f = 3·10⁸ / 1.89·10⁹ ≈ 158.7 mm. Modelde dipol uzunluğu 83.35 mm alındı. Port empedansı, yarım dalga dipolün giriş direnci olan 73 Ω'a ayarlandı.
